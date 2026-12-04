@@ -1,0 +1,27 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/bbq-types",
+    "crates/bbq-crypto",
+    "crates/bbq-stark",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+rust-version = "1.77"
+repository = "https://github.com/bbqbz/bbq-core"
+
+[profile.dev.package.fips204]
+opt-level = 3
+
+[profile.dev.package.fips205]
+opt-level = 3
+
+[profile.dev.package.bbq-stark]
+opt-level = 3
+
+[profile.release]
+opt-level = 3
+lto = "thin"

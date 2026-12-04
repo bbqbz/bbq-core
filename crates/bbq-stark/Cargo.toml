@@ -1,0 +1,12 @@
+[package]
+name = "bbq-stark"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77.1"
+description = "BBQ-STARK: Pure-Rust, zero-ECC hash-based FRI-STARK batch prover and verifier over the Goldilocks field for BBQ-L2"
+
+[dependencies]
+serde = { version = "1.0.197", features = ["derive"] }
+serde_json = "1.0.115"
+sha3 = "0.10.8"
+thiserror = "1.0.58"
